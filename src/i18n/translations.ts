@@ -50,6 +50,10 @@ export const translations = {
     },
     plans: {
       title: "Planerade Parningar",
+      completedMating: "Parning mellan At Heart Hie och Wingardiums Caspian är genomförd och ungar väntas i mitten av december.",
+      plannedMating: "Plan på att para At Heart Hei med At Heart Fux i december/januari.",
+      completedMatingImageAlt: "At Heart Hie och Wingardiums Caspian",
+      plannedMatingImageAlt: "At Heart Hei och At Heart Fux",
       subtitle: "Aktuella planer för kommande kullar",
       heroAlt: "Somalikatter i avelsmiljö",
       visitInfo: "Besöka kattungarna kan ske tidigast när de är 8 veckor och fått sin första vaccination och bokas via överenskommelse. För bokning av kattunge tas en tingningsavgift ut. Jag använder mig av SVERAKs rekommenderade Tingningsavtal och även Köpekontrakt.",
@@ -228,6 +232,10 @@ export const translations = {
     },
     plans: {
       title: "PLANNED MATINGS",
+      completedMating: "The mating between At Heart Hie and Wingardiums Caspian has been completed, and kittens are expected in mid-December.",
+      plannedMating: "We plan to mate At Heart Hei with At Heart Fux in December/January.",
+      completedMatingImageAlt: "At Heart Hie and Wingardiums Caspian",
+      plannedMatingImageAlt: "At Heart Hei and At Heart Fux",
       subtitle: "Current plans for upcoming litters",
       heroAlt: "Somali cats in breeding environment",
       visitInfo: "Visits to the kittens can take place no earlier than when they are 8 weeks old and have received their first vaccination, and are booked by arrangement. A booking fee is charged for booking a kitten. I use SVERAK's recommended Booking Agreement and Purchase Contract.",

@@ -1,18 +1,11 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { Button } from "@/components/ui/button";
-import { useNavigate } from "react-router-dom";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { translations } from "@/i18n/translations";
 import planerHero from "@/assets/planer-hero-new.jpg";
-import planerCat1 from "@/assets/planer-cat-1.png";
-import planerCat2 from "@/assets/planer-cat-2.png";
-import planerCat3 from "@/assets/planer-cat-3.png";
-import planerCat4 from "@/assets/planer-cat-4.png";
-import planerCat5 from "@/assets/planer-cat-5.png";
-import planerCat6 from "@/assets/planer-cat-6.png";
+import hieCaspian from "@/assets/pairing-hie-caspian.png.asset.json";
+import heiFux from "@/assets/pairing-hei-fux.png.asset.json";
 const Planer = () => {
-  const navigate = useNavigate();
   const {
     language
   } = useLanguage();
@@ -30,6 +23,17 @@ const Planer = () => {
           <div className="container mx-auto px-4 py-12 md:py-16 max-w-4xl">
             {/* Heading */}
             <h1 className="text-brand-gold text-3xl md:text-4xl mb-6 font-heading uppercase tracking-wide">{t.plans.title}</h1>
+
+            <div className="space-y-12 mb-12">
+              <section className="space-y-6">
+                <p className="text-brand-gold font-body font-light leading-snug text-sm md:text-base">{t.plans.completedMating}</p>
+                <img src={hieCaspian.url} alt={t.plans.completedMatingImageAlt} width={768} height={921} className="w-full max-w-lg h-auto rounded-lg" />
+              </section>
+              <section className="space-y-6">
+                <p className="text-brand-gold font-body font-light leading-snug text-sm md:text-base">{t.plans.plannedMating}</p>
+                <img src={heiFux.url} alt={t.plans.plannedMatingImageAlt} width={922} height={768} className="w-full max-w-lg h-auto rounded-lg" />
+              </section>
+            </div>
 
             {/* Intro Text */}
             <div className="text-brand-gold font-body font-light leading-snug text-sm md:text-base mb-12 space-y-2">
