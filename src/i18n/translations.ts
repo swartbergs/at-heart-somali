@@ -84,7 +84,10 @@ export const translations = {
     },
     kittens: {
       title: "Aktuella Kattungar",
-      intro: "Vi har inga kullar planerade den närmsta tiden, men du är varmt välkommen att skicka in en intresseanmälan via hemsidan, mejla till pi@tupplurens.se eller följa oss på Instagram. Då håller vi dig uppdaterad så snart vi har nyheter om nästa kull.",
+      intro: "Vi väntar en kull i mitten av december mellan At Heart Hie och Wingardiums Caspian. Du är varmt välkommen att skicka in en intresseanmälan via hemsidan, mejla till pi@tupplurens.se eller följa oss på Instagram.",
+      visitInfo: "Besök av kattungar tidigast efter att kattungarna fyllt 8 veckor och fått sin första vaccination.",
+      bookingInfo: "Vid bokning av kattunge tas en tingningsavgift ut. Jag använder mig av SVERAKs rekommenderade tingningsavtal och även SVERAKs köpekontrakt.",
+      announcementImageAlt: "Två katter i en vintermiljö",
       heroAlt: "Somalikattungar",
       litter: "Kull",
       born: "Född",
@@ -259,7 +262,10 @@ export const translations = {
     },
     kittens: {
       title: "Available Kittens",
-      intro: "We have no litters planned in the near future, but you are warmly welcome to send a registration of interest via the website, email pi@tupplurens.se or follow us on Instagram. We will keep you updated as soon as we have news about the next litter.",
+      intro: "We are expecting a litter in mid-December from At Heart Hie and Wingardiums Caspian. You are warmly welcome to register your interest via the website, email pi@tupplurens.se or follow us on Instagram.",
+      visitInfo: "Visits to the kittens can take place no earlier than when they are 8 weeks old and have received their first vaccination.",
+      bookingInfo: "A deposit is required when reserving a kitten. I use SVERAK’s recommended deposit agreement and SVERAK’s purchase contract.",
+      announcementImageAlt: "Two cats in a winter setting",
       heroAlt: "Somali kittens",
       litter: "Litter",
       born: "Born",

@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { translations } from "@/i18n/translations";
+import decemberCats from "@/assets/cats-december.png.asset.json";
 
 const Kattungar = () => {
   const { language } = useLanguage();
@@ -22,12 +23,17 @@ const Kattungar = () => {
           {/* Intro Text */}
           <div className="text-brand-gold font-body font-light leading-snug text-sm md:text-base mb-12 space-y-4">
             <p>{t.kittens.intro}</p>
-            <p>
-              {language === 'sv' 
-                ? 'Besök av kattungar tidigast efter att kattungarna fyllt 8 veckor. Besök bokas via överenskommelse. Vid bokning av kattunge tas en tingningsavgift ut. Jag använder mig av SVERAKs rekommenderade tingningsavtal och även SVERAKs köpekontrakt.'
-                : 'Visits to kittens at the earliest after the kittens have turned 8 weeks old. Visits are booked by agreement. A deposit fee is charged when booking a kitten. I use SVERAK\'s recommended Deposit Agreement and also SVERAK\'s Purchase Agreement.'}
-            </p>
+            <p>{t.kittens.visitInfo}</p>
+            <p>{t.kittens.bookingInfo}</p>
           </div>
+
+          <img
+            src={decemberCats.url}
+            alt={t.kittens.announcementImageAlt}
+            width={768}
+            height={921}
+            className="w-full max-w-lg h-auto rounded-lg mb-12"
+          />
 
           {/* Litters Section */}
           <div className="space-y-16">
