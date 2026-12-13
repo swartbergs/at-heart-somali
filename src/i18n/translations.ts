@@ -142,6 +142,13 @@ export const translations = {
     },
     shows: {
       title: "Utställning och utmärkelser",
+      novemberStockholm: {
+        date: "22 november 2026",
+        location: "Stockholm, SVERIGE",
+        club: "Birkakattens kattklubb",
+        dayLabel: "SÖNDAG",
+        result: "IC JCH KCH SE* At Heart blev med titeln INTERNATIONAL CHAMPION"
+      },
       heroAlt: "Utställningsband och pokaler",
       date: "Datum",
       location: "Plats",
@@ -324,6 +331,13 @@ export const translations = {
     },
     shows: {
       title: "Shows and Awards",
+      novemberStockholm: {
+        date: "November 22, 2026",
+        location: "Stockholm, SWEDEN",
+        club: "Birkakattens Cat Club",
+        dayLabel: "SUNDAY",
+        result: "IC JCH KCH SE* At Heart received the title INTERNATIONAL CHAMPION"
+      },
       heroAlt: "Show ribbons and trophies",
       date: "Date",
       location: "Location",

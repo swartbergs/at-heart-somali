@@ -18,6 +18,7 @@ import showOrebro2 from "@/assets/show-orebro-2.jpg";
 import showOrebro3 from "@/assets/show-orebro-3.jpg";
 import showVasteras1 from "@/assets/show-vasteras-1.jpg";
 import showStockholmCaspianAsset from "@/assets/show-stockholm-caspian.jpg.asset.json";
+import stockholmNovember from "@/assets/stockholm-november-champion.jpg.asset.json";
 const showStockholmCaspian = showStockholmCaspianAsset.url;
 
 const Utstallning = () => {
@@ -25,6 +26,16 @@ const Utstallning = () => {
   const t = translations[language];
 
   const shows = [
+    {
+      date: t.shows.novemberStockholm.date,
+      location: t.shows.novemberStockholm.location,
+      mainImage: stockholmNovember.url,
+      gridImages: [],
+      club: t.shows.novemberStockholm.club,
+      subtitle: "",
+      results: [t.shows.novemberStockholm.result],
+      dayLabel: t.shows.novemberStockholm.dayLabel
+    },
     {
       date: language === 'sv' ? "17 maj 2026" : "May 17, 2026",
       location: language === 'sv' ? "Stockholm, SVERIGE" : "Stockholm, SWEDEN",
