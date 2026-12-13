@@ -147,7 +147,7 @@ export const translations = {
         location: "Stockholm, SVERIGE",
         club: "Birkakattens kattklubb",
         dayLabel: "SÖNDAG",
-        result: "IC JCH KCH SE* At Heart blev med titeln INTERNATIONAL CHAMPION"
+        result: "IC JCH KCH SE* At Heart Jes blev med titeln INTERNATIONAL CHAMPION"
       },
       heroAlt: "Utställningsband och pokaler",
       date: "Datum",
@@ -336,7 +336,7 @@ export const translations = {
         location: "Stockholm, SWEDEN",
         club: "Birkakattens Cat Club",
         dayLabel: "SUNDAY",
-        result: "IC JCH KCH SE* At Heart received the title INTERNATIONAL CHAMPION"
+        result: "IC JCH KCH SE* At Heart Jes received the title INTERNATIONAL CHAMPION"
       },
       heroAlt: "Show ribbons and trophies",
       date: "Date",
