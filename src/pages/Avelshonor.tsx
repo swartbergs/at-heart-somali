@@ -34,7 +34,7 @@ const Avelshonor = () => {
     bloodType: "A/AB"
   }, {
     id: "cat-jes",
-    name: "CH JCH KCH SE*At Heart Jes, SOM n",
+    name: "IC JCH KCH SE*At Heart Jes, SOM n",
     image: catJes,
     birthDate: "2024-06-14",
     mother: "SC SE*At Heart Cat, SOM n",
